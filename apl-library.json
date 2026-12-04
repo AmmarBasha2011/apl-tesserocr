@@ -1,0 +1,20 @@
+{
+  "name": "tesserocr",
+  "package": "tesserocr",
+  "version": "1.0.0",
+  "title": "مكتبة tesserocr — مكتبة tesserocr للغة APL للغة APL",
+  "description": "مكتبة tesserocr للغة APL. كلمات عربية للغة APL تلف حزمة tesserocr.",
+  "entry": "tesserocr_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tesserocr"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tesserocr"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tesserocr"
+}
