@@ -3,7 +3,7 @@
  "package": "tesserocr",
  "version": "1.0.0",
  "title": "مكتبة tesserocr للغة APL",
- "description": "مكتبة tesserocr للغة APL. كلمات عربية للغة APL تلف حزمة tesserocr.",
+ "description": "قراءة النصوص من الصور عبر Tesseract بأسماء عربية: الصفحات والصناديق.",
  "entry": "tesserocr_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
